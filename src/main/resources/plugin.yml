@@ -1,0 +1,37 @@
+name: Growth
+main: net.Freak_64.custom.growth.growth
+version: 1.0
+author: Freak_64
+description: Minecraft online time and level plugin
+softdepend:
+  - PlaceholderAPI
+load: STARTUP
+
+commands:
+  growth:
+    description: Growth plugin commands
+    usage: /growth <help|get|setxp|setlevel|listall>
+    permission: growth.admin
+    aliases:
+      - level
+    subcommands:
+      help:
+        description: Show help information
+        usage: /growth help
+      get:
+        description: Get player's level and experience
+        usage: /growth get <player>
+      setxp:
+        description: Set player's experience
+        usage: /growth setxp <player> <experience>
+      setlevel:
+        description: Set player's level
+        usage: /growth setlevel <player> <level>
+      listall:
+        description: Show player ranking by experience (paged)
+        usage: /growth listall [page]
+
+permissions:
+  growth.admin:
+    description: Allows access to all growth commands
+    default: op
